@@ -14,7 +14,7 @@
 | `PLAYGROUND_SITE_BLADE_LOAD_VIEWS`  | `bool` | `playground-site-blade.load.views`  |
 | `PLAYGROUND_SITE_BLADE_LOAD_ROUTES` | `bool` | `playground-site-blade.load.routes` |
 
-`PLAYGROUND_SITE_BLADE_LOAD_ROUTES` must be enabled to load the routes in the application (unless published to your app - the control for this is in the [ServiceProvider.php](/blob/develop/src/ServiceProvider.php))
+`PLAYGROUND_SITE_BLADE_LOAD_ROUTES` must be enabled to load the routes in the application (unless published to your app - the control for this is in the [ServiceProvider.php](/gammamatrix/playground-site-blade/blob/develop/src/ServiceProvider.php))
 
 ## Middleware
 
