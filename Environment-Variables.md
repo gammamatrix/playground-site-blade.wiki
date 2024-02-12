@@ -29,7 +29,7 @@ The middleware values can be customized. See the default values on the command l
 ## Routes
 
 | env()                                    | type   | config()                                 |
-|------------------------------------------|------------------------------------------|
+|------------------------------------------|--------|------------------------------------------|
 | `PLAYGROUND_SITE_BLADE_ROUTES_ABOUT`     | `bool` | `playground-site-blade.routes.about`     |
 | `PLAYGROUND_SITE_BLADE_ROUTES_BOOTSTRAP` | `bool` | `playground-site-blade.routes.bootstrap` |
 | `PLAYGROUND_SITE_BLADE_ROUTES_DASHBOARD` | `bool` | `playground-site-blade.routes.dashboard` |
