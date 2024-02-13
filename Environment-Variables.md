@@ -50,10 +50,8 @@ The middleware values can be customized. See the default values on the command l
 
 ## UI
 
-If `PLAYGROUND_SITE_BLADE_LAYOUT` is not set, it defaults to `PLAYGROUND_BLADE_LAYOUT` from the base [Playground Blade](https://github.com/gammamatrix/playground-blade) package.
-
-| env()                          | type   | config()                       |
-|--------------------------------|--------|--------------------------------|
-| `PLAYGROUND_SITE_BLADE_LAYOUT` | `bool` | `playground-site-blade.layout` |
-| `PLAYGROUND_SITE_BLADE_VIEW`   | `bool` | `playground-site-blade.view`   |
+| env()                          | type     | config()                       |
+|--------------------------------|----------|--------------------------------|
+| `PLAYGROUND_SITE_BLADE_LAYOUT` | `string` | `playground-site-blade.layout` |
+| `PLAYGROUND_SITE_BLADE_VIEW`   | `string` | `playground-site-blade.view`   |
 
